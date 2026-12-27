@@ -30,9 +30,22 @@ Host up to three friends. You can tend the crops while they lay belts or haul or
 
 <p><picture><source media="(prefers-color-scheme: dark)" srcset="images/development-dark.png"><img src="images/development-light.png" alt="" width="24" align="absmiddle"></picture>&nbsp; <strong>In development.</strong> Both starts, farming, factories and co-op are playable. The full journey to the Maw is planned.</p>
 
-### In-game screenshots
+### Life out here
 
-Every picture was taken in the game. Look for the survivors: they show how big these places are.
+Every picture on this page was taken in the game.
+
+<p>
+<img src="images/game-wren.jpg" alt="The Wren low over the forests of Hearth" width="49%"> <img src="images/game-village.jpg" alt="Smoke rising from the cottages behind a field of wheat" width="49%"><br>
+<img src="images/game-bazaar.jpg" alt="Travellers crossing the Kestrel bazaar" width="49%"> <img src="images/game-wake.jpg" alt="Waking up in orbit: the broken ship outside the pod window" width="49%"><br>
+<img src="images/game-halcyon.jpg" alt="The wreck of the Halcyon on Hearth" width="49%"> <img src="images/game-pickaxe.jpg" alt="A survivor with a pick among purple flowers" width="49%"><br>
+<img src="images/game-smelter.jpg" alt="A belt carrying ore into a smelter by the sea" width="49%"> <img src="images/game-atrium.jpg" alt="The blue globe above the stairs of the Kestrel Exchange" width="49%"><br>
+<img src="images/game-steam.jpg" alt="Steam engine and smelters at work" width="49%"> <img src="images/game-pods.jpg" alt="Mist spilling from open cryopods inside the Halcyon" width="49%"><br>
+<img src="images/game-ridge.jpg" alt="The Wren at the rim of a red crater on the moon" width="49%"> <img src="images/game-lamplight.jpg" alt="The village square after sundown" width="49%">
+</p>
+
+### The worlds
+
+Look for the survivors. They show how big these places are.
 
 <p>
 <img src="images/world-maw.jpg" alt="The Maw above Hearth" width="49%"> <img src="images/world-rime.jpg" alt="A lone survivor among the ice spires of Rime" width="49%"><br>
