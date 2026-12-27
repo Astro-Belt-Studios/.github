@@ -32,7 +32,15 @@ Host up to three friends. You can tend the crops while they lay belts or haul or
 
 ### In-game screenshots
 
+Every picture was taken in the game. Look for the survivors: they show how big these places are.
+
 <p>
-<img src="images/woodland.png" alt="Sunlit trees and wildflowers on Hearth" width="49%"> <img src="images/ice.png" alt="The rings of Anvil above the ice on Wisp" width="49%"><br>
-<img src="images/ochre.png" alt="Blue plants beneath the red cliffs of Ochre" width="49%"> <img src="images/orbit.png" alt="The blue curve of Hearth seen from orbit" width="49%">
+<img src="images/world-maw.jpg" alt="The Maw above Hearth" width="49%"> <img src="images/world-rime.jpg" alt="A lone survivor among the ice spires of Rime" width="49%"><br>
+<img src="images/world-hearth.jpg" alt="A clearing in the birch woods of Hearth" width="49%"> <img src="images/world-anvil.jpg" alt="Wisp crossing the rings of Anvil" width="49%"><br>
+<img src="images/world-ochre.jpg" alt="A traveller and a weather mast on Ochre" width="49%"> <img src="images/world-moon.jpg" alt="The outpost on Hearth's moon" width="49%"><br>
+<img src="images/world-cinder.jpg" alt="Steam rising on volcanic Cinder" width="49%"> <img src="images/world-thule.jpg" alt="Thule and its icy moon Rime" width="49%"><br>
+<img src="images/world-pale.jpg" alt="Blue ice domes on Pale beneath Tempest" width="49%"> <img src="images/world-tempest.jpg" alt="Volcanic Brand in front of the storm giant Tempest" width="49%"><br>
+<img src="images/world-rust.jpg" alt="The rings of Ochre rising over Rust" width="49%"> <img src="images/world-shard.jpg" alt="Jagged ice on Shard under the crescent of Thule" width="49%"><br>
+<img src="images/world-hearth-orbit.jpg" alt="Hearth and its moon from orbit" width="49%"> <img src="images/world-slate.jpg" alt="Pillars of split rock on Slate" width="49%"><br>
+<img src="images/world-solitude.jpg" alt="Solitude and Echo at the edge of the system" width="49%"> <img src="images/ice.png" alt="The rings of Anvil above the ice on Wisp" width="49%">
 </p>
