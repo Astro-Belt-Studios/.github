@@ -36,11 +36,14 @@ Every picture was taken in the game. Look for the survivors: they show how big t
 
 <p>
 <img src="images/world-maw.jpg" alt="The Maw above Hearth" width="49%"> <img src="images/world-rime.jpg" alt="A lone survivor among the ice spires of Rime" width="49%"><br>
-<img src="images/world-hearth.jpg" alt="A clearing in the birch woods of Hearth" width="49%"> <img src="images/world-anvil.jpg" alt="Wisp crossing the rings of Anvil" width="49%"><br>
-<img src="images/world-ochre.jpg" alt="A traveller and a weather mast on Ochre" width="49%"> <img src="images/world-moon.jpg" alt="The outpost on Hearth's moon" width="49%"><br>
+<img src="images/world-mire.jpg" alt="Glowing mushrooms by the survey pier on Mire" width="49%"> <img src="images/world-wisp.jpg" alt="The rings of Anvil above the broken ice of Wisp" width="49%"><br>
+<img src="images/world-hearth.jpg" alt="A survivor among the birches and flowers of Hearth" width="49%"> <img src="images/world-anvil.jpg" alt="Wisp crossing the rings of Anvil" width="49%"><br>
+<img src="images/world-brand.jpg" alt="Sulphur cliffs on Brand beneath Tempest" width="49%"> <img src="images/world-moon.jpg" alt="The outpost on Hearth's moon" width="49%"><br>
+<img src="images/world-ochre-desert.jpg" alt="A traveller and a weather mast in the desert of Ochre" width="49%"> <img src="images/world-ochre.jpg" alt="A ship passing Ochre and its rings" width="49%"><br>
 <img src="images/world-cinder.jpg" alt="Steam rising on volcanic Cinder" width="49%"> <img src="images/world-thule.jpg" alt="Thule and its icy moon Rime" width="49%"><br>
 <img src="images/world-pale.jpg" alt="Blue ice domes on Pale beneath Tempest" width="49%"> <img src="images/world-tempest.jpg" alt="Volcanic Brand in front of the storm giant Tempest" width="49%"><br>
+<img src="images/world-fen.jpg" alt="Green light in the hollows of Fen, with Mire above" width="49%"> <img src="images/world-shroud.jpg" alt="Shroud and its orange smog beside Tempest" width="49%"><br>
 <img src="images/world-rust.jpg" alt="The rings of Ochre rising over Rust" width="49%"> <img src="images/world-shard.jpg" alt="Jagged ice on Shard under the crescent of Thule" width="49%"><br>
 <img src="images/world-hearth-orbit.jpg" alt="Hearth and its moon from orbit" width="49%"> <img src="images/world-slate.jpg" alt="Pillars of split rock on Slate" width="49%"><br>
-<img src="images/world-solitude.jpg" alt="Solitude and Echo at the edge of the system" width="49%"> <img src="images/ice.png" alt="The rings of Anvil above the ice on Wisp" width="49%">
+<img src="images/world-cairn.jpg" alt="Sunlight slipping past Anvil above Cairn" width="49%"> <img src="images/world-solitude.jpg" alt="Solitude and Echo at the edge of the system" width="49%">
 </p>
