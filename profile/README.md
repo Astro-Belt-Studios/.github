@@ -7,9 +7,9 @@ We’re a small independent game studio in the UK.
 Your ship breaks up over Hearth. Far out in the dark, a black hole called the Maw is growing. In Astro Belt, you build a home from what’s left of the wreck.
 
 <p>
-<picture><source media="(prefers-color-scheme: dark)" srcset="images/explore-dark.png"><img src="images/explore-light.png" alt="" width="24" align="absmiddle" vspace="5"></picture>&nbsp; Wake up in a meadow on Hearth or among the wreckage in orbit.<br>
-<picture><source media="(prefers-color-scheme: dark)" srcset="images/factory-dark.png"><img src="images/factory-light.png" alt="" width="24" align="absmiddle" vspace="5"></picture>&nbsp; Carry water from the pond until you can pipe it into your workshop.<br>
-<picture><source media="(prefers-color-scheme: dark)" srcset="images/coop-dark.png"><img src="images/coop-light.png" alt="" width="24" align="absmiddle" vspace="5"></picture>&nbsp; Go it alone or share the work with friends.
+<picture><source media="(prefers-color-scheme: dark)" srcset="images/explore-row-dark.png"><img src="images/explore-row-light.png" alt="" width="24" align="absmiddle"></picture>&nbsp; Wake up in a meadow on Hearth or among the wreckage in orbit.<br>
+<picture><source media="(prefers-color-scheme: dark)" srcset="images/factory-row-dark.png"><img src="images/factory-row-light.png" alt="" width="24" align="absmiddle"></picture>&nbsp; Carry water from the pond until you can pipe it into your workshop.<br>
+<picture><source media="(prefers-color-scheme: dark)" srcset="images/coop-row-dark.png"><img src="images/coop-row-light.png" alt="" width="24" align="absmiddle"></picture>&nbsp; Go it alone or share the work with friends.
 </p>
 
 ### <picture><source media="(prefers-color-scheme: dark)" srcset="images/build-dark.png"><img src="images/build-light.png" alt="" width="24" align="absmiddle"></picture>&nbsp; From hand tools to a factory
